@@ -1,5 +1,5 @@
 # lib-wglr-v3
-
+## small web graphics runtime... primitives and customiable build
 - compile v3 - into wasm and web gl , webgpu options
 - create tooling - build and runtime entirely configurable
 - zero dependencies, take a look at my work how to optimise css animation,
